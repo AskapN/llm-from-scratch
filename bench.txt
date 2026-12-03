@@ -1,6 +1,0 @@
-NVIDIA GeForce RTX 5080
-torch.bfloat16   n=4096     1.29 ms   106.2 TFLOPS
-torch.float16    n=4096     1.19 ms   115.5 TFLOPS
-torch.float32    n=4096     3.39 ms    40.5 TFLOPS
-torch.bfloat16   n=8192     9.12 ms   120.6 TFLOPS
-peak VRAM, GB: 0.55
